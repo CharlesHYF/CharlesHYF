@@ -1,6 +1,9 @@
 <!-- 顶部动态打字机标题 -->
 <div align="center">
-  <img src="https://demolab.com" alt="Typing SVG" />
+
+# Hi there 👋, I'm Charles
+**AI Full-Stack Developer | Building AI Agent Skills & LLM Infrastructure**
+
 </div>
 
 ### 🧑‍💻 关于我 (About Me)
