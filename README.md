@@ -2,7 +2,7 @@
 <div align="center">
 
 # Hi there 👋, I'm Charles
-**AI Full-Stack Developer | Building AI Agent Skills & LLM Infrastructure**
+**Full-Stack Developer | Building AI Agent Skills & LLM Infrastructure**
 
 </div>
 
