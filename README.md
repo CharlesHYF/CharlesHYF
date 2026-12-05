@@ -26,7 +26,7 @@
 }
 ```
 
-### 🚀 核心开源项目 (Featured Projects)
+### 🚀 开源项目 (Featured Projects)
 
 | 项目名称 | 主要语言 | 简介 |
 | :--- | :--- | :--- |
