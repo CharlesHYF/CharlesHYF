@@ -43,5 +43,5 @@
 - **Architecture & Ops**: `Microservices` · `Distributed Systems` · `Docker` · `Linux`
 
 ### 📫 找到我 (Connect)
-- 💻 **Gitee**：`https://gitee.com`
+- 💻 **Gitee**：`https://gitee.com/CHARLES_XDXD`
 - 📧 **Email**：`w1400214654@outlook.com`
