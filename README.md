@@ -23,7 +23,7 @@
 }
 ```
 
-### 🚀 核心开源项目 (Featured Projects)
+### 🚀 开源项目 (Featured Projects)
 
 | 项目名称 | 主要语言 | 简介 |
 | :--- | :--- | :--- |
@@ -35,11 +35,7 @@
 
 ### 🛠️ 技术栈 (Tech Stack)
 
-<p align="left">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev" alt="Tech Stack" />
-  </a>
-</p>
+`Java` · `Go` · `Python` · `TypeScript` · `Vue` · `Shell` · `Docker` · `Linux`
 
 ### 📫 找到我 (Connect)
 - 💻 **Gitee**：[https://gitee.com](https://gitee.com)
