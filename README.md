@@ -12,7 +12,7 @@
 ```json
 {
   "name": "Charles",
-  "role": "AI Full-Stack Developer",
+  "role": "Full-Stack Developer",
   "languages": ["Java", "Go", "Python", "TypeScript"],
   "experience": {
     "past": "Distributed Microservices & High-Concurrency Systems",
